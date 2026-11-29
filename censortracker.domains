@@ -38,7 +38,6 @@ analytics.bigbeartechworld.com
 cdn.bigbeartechworld.com
 embed.tawk.to
 va.tawk.to
-www.clarity.ms
 i.imgur.com
 scripts.clarity.ms
 toptracker.ru
@@ -317,7 +316,6 @@ githubusercontent.com
 rublacklist.net
 downdetector.com
 apple.com
-microsoft.com
 fbcdn.net
 facebook.com
 armin.dev
@@ -442,15 +440,19 @@ u3c3.com
 uuporn.link
 itorrents.net
 friendlyelec.com
+www.clarity.ms
 copilot.com
+arc.msn.com
+microsoft.com
 admin.microsoft.com
 browser.events.data.microsoft.com
-arc.msn.com
 graph.microsoft.com
 login.microsoftonline.com
 res.cdn.office.net
+uhf.microsoft.com
 res.public.onecdn.static.microsoft
 substrate.office.com
+wcpstatic.microsoft.com
 cdn.discordapp.com
 js.monitor.azure.com
 203.207.55.76
