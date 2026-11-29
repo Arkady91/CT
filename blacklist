@@ -91,8 +91,8 @@
 ||adjust.com^$dnsrewrite=NOERROR;A;0.0.0.0
 ||cdn.sales-ninja.me^$dnsrewrite=NOERROR;A;0.0.0.0
 ||api.sales-ninja.me^$dnsrewrite=NOERROR;A;0.0.0.0
-||prod-lt-playstoregatewayadapter-pa.googleapis.com^$dnsrewrite=NOERROR;A;0.0.0.0
-||playstoregatewayadapter-pa.googleapis.com^$dnsrewrite=NOERROR;A;0.0.0.0
+# ||prod-lt-playstoregatewayadapter-pa.googleapis.com^$dnsrewrite=NOERROR;A;0.0.0.0
+# ||playstoregatewayadapter-pa.googleapis.com^$dnsrewrite=NOERROR;A;0.0.0.0
 
 ||cdn.fontmeyou.com^$dnsrewrite=NOERROR;A;0.0.0.0||ssrw.metd*gim.com^$dnsrewrite=NOERROR;A;0.0.0.0
 ||clck.yandex.ru^$important # (Внимание: это может сломать поиск. Если поиск Яндекса перестанет работать, удалите эту строку)
