@@ -267,3 +267,9 @@
 ||res.xmoky.tech^$important
 ||liketech.site^$important
 ||bigo.*^$important
+hms.huawei.com
+hicloud.com
+dbankcloud.com
+||vk.com$domain=~vk.com|~vk.ru
+||bing.com^$domain=~bing.com|~microsoft.com|~windows.com
+||msn.com^$domain=~msn.com|~microsoft.com
