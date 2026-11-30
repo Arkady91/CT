@@ -88,6 +88,87 @@
 @@||hy2-*-*.aloranode.top^$important
 
 
+||sdk.mail.ru^$dnsrewrite=NOERROR;A;0.0.0.0
+||rok.mail.ru^$dnsrewrite=NOERROR;A;0.0.0.0
+||api.inappstory.ru^$dnsrewrite=NOERROR;A;0.0.0.0
+||appsflyer.com^$dnsrewrite=NOERROR;A;0.0.0.0
+||googletagmanager.com^$dnsrewrite=NOERROR;A;0.0.0.0
+||yandexadexchange.net^$dnsrewrite=NOERROR;A;0.0.0.0
+||ad.adriver.ru^$dnsrewrite=NOERROR;A;0.0.0.0
+||dsp.adfox.ru^$dnsrewrite=NOERROR;A;0.0.0.0
+||partner.yandex.ru^$dnsrewrite=NOERROR;A;0.0.0.0
+||rs.yandex.ru^$dnsrewrite=NOERROR;A;0.0.0.0
+||doubleclick.net^$dnsrewrite=NOERROR;A;0.0.0.0 # Google Ads
+||googlesyndication.com^$dnsrewrite=NOERROR;A;0.0.0.0 # Google Ads
+||pagead2.googlesyndication.com^$dnsrewrite=NOERROR;A;0.0.0.0 # Google Ads
+||g.doubleclick.net^$dnsrewrite=NOERROR;A;0.0.0.0 # Google Ads
+||google-analytics.com^$dnsrewrite=NOERROR;A;0.0.0.0 # Аналитика + Реклама
+||adsrvr.org^$dnsrewrite=NOERROR;A;0.0.0.0 # Taboola, Outbrain
+||taboola.com^$dnsrewrite=NOERROR;A;0.0.0.0 # Native ads
+||outbrain.com^$dnsrewrite=NOERROR;A;0.0.0.0 # Native ads
+||smartclip.net^$dnsrewrite=NOERROR;A;0.0.0.0 # Крупная сеть
+||adform.net^$dnsrewrite=NOERROR;A;0.0.0.0 # Крупная сеть
+||yandex.ru/rs/*$dnsrewrite=NOERROR;A;0.0.0.0 # Яндекс Директ
+||yandex.ru/yabs/*$dnsrewrite=NOERROR;A;0.0.0.0 # Яндекс Директ
+||yastatic.net/dfp/$dnsrewrite=NOERROR;A;0.0.0.0
+||yastatic.net/pcode/vast/$dnsrewrite=NOERROR;A;0.0.0.0
+||an.yandex.ru^$dnsrewrite=NOERROR;A;0.0.0.0 # Яндекс Директ
+||awaps.yandex.ru^$dnsrewrite=NOERROR;A;0.0.0.0 # Яндекс Директ
+||adfox.net^$dnsrewrite=NOERROR;A;0.0.0.0 # VK / Mail.ru Group
+||mytarget.mail.ru^$dnsrewrite=NOERROR;A;0.0.0.0 # MyTarget
+||apmtrack.ru^$dnsrewrite=OK;A;0.0.0.0 # Рамблер
+||adobe.io^$dnsrewrite=NOERROR;A;0.0.0.0 # Adobe Analytics
+||atdmt.com^$dnsrewrite=NOERROR;A;0.0.0.0 # Microsoft Advertising
+||scorecardresearch.com^$dnsrewrite=NOERROR;A;0.0.0.0 # ComScore
+||quantserve.com^$dnsrewrite=NOERROR;A;0.0.0.0 # QS
+||teads.tv^$dnsrewrite=NOERROR;A;0.0.0.0 # Видеореклама
+||criteo.com^$dnsrewrite=NOERROR;A;0.0.0.0 # Criteo
+||openx.net^$dnsrewrite=NOERROR;A;0.0.0.0 # OpenX
+||cu.dzen.ru^$dnsrewrite=NOERROR;A;0.0.0.0
+||mradx.net^$dnsrewrite=NOERROR;A;0.0.0.0
+||*.ms.ok.ru^$dnsrewrite=NOERROR;A;0.0.0.0
+||*.mscu.ok.ru^$dnsrewrite=NOERROR;A;0.0.0.0
+||sdk.mail.ru^$dnsrewrite=NOERROR;A;0.0.0.0
+||rok.mail.ru^$dnsrewrite=NOERROR;A;0.0.0.0
+||api.inappstory.ru^$dnsrewrite=NOERROR;A;0.0.0.0
+||appsflyer.com^$dnsrewrite=NOERROR;A;0.0.0.0
+||googletagmanager.com^$dnsrewrite=NOERROR;A;0.0.0.0
+||yandexadexchange.net^$dnsrewrite=NOERROR;A;0.0.0.0
+||ad.adriver.ru^$dnsrewrite=NOERROR;A;0.0.0.0
+||dsp.adfox.ru^$dnsrewrite=NOERROR;A;0.0.0.0
+||partner.yandex.ru^$dnsrewrite=NOERROR;A;0.0.0.0
+||rs.yandex.ru^$dnsrewrite=NOERROR;A;0.0.0.0
+||doubleclick.net^$dnsrewrite=NOERROR;A;0.0.0.0 # Google Ads
+||googlesyndication.com^$dnsrewrite=NOERROR;A;0.0.0.0 # Google Ads
+||pagead2.googlesyndication.com^$dnsrewrite=NOERROR;A;0.0.0.0 # Google Ads
+||g.doubleclick.net^$dnsrewrite=NOERROR;A;0.0.0.0 # Google Ads
+||google-analytics.com^$dnsrewrite=NOERROR;A;0.0.0.0 # Аналитика + Реклама
+||adsrvr.org^$dnsrewrite=NOERROR;A;0.0.0.0 # Taboola, Outbrain
+||taboola.com^$dnsrewrite=NOERROR;A;0.0.0.0 # Native ads
+||outbrain.com^$dnsrewrite=NOERROR;A;0.0.0.0 # Native ads
+||smartclip.net^$dnsrewrite=NOERROR;A;0.0.0.0 # Крупная сеть
+||adform.net^$dnsrewrite=NOERROR;A;0.0.0.0 # Крупная сеть
+||yandex.ru/rs/*$dnsrewrite=NOERROR;A;0.0.0.0 # Яндекс Директ
+||yandex.ru/yabs/*$dnsrewrite=NOERROR;A;0.0.0.0 # Яндекс Директ
+||yastatic.net/dfp/$dnsrewrite=NOERROR;A;0.0.0.0
+||yastatic.net/pcode/vast/$dnsrewrite=NOERROR;A;0.0.0.0
+||an.yandex.ru^$dnsrewrite=NOERROR;A;0.0.0.0 # Яндекс Директ
+||awaps.yandex.ru^$dnsrewrite=NOERROR;A;0.0.0.0 # Яндекс Директ
+||adfox.net^$dnsrewrite=NOERROR;A;0.0.0.0 # VK / Mail.ru Group
+||mytarget.mail.ru^$dnsrewrite=NOERROR;A;0.0.0.0 # MyTarget
+||apmtrack.ru^$dnsrewrite=OK;A;0.0.0.0 # Рамблер
+||adobe.io^$dnsrewrite=NOERROR;A;0.0.0.0 # Adobe Analytics
+||atdmt.com^$dnsrewrite=NOERROR;A;0.0.0.0 # Microsoft Advertising
+||scorecardresearch.com^$dnsrewrite=NOERROR;A;0.0.0.0 # ComScore
+||quantserve.com^$dnsrewrite=NOERROR;A;0.0.0.0 # QS
+||teads.tv^$dnsrewrite=NOERROR;A;0.0.0.0 # Видеореклама
+||criteo.com^$dnsrewrite=NOERROR;A;0.0.0.0 # Criteo
+||openx.net^$dnsrewrite=NOERROR;A;0.0.0.0 # OpenX
+||cu.dzen.ru^$dnsrewrite=NOERROR;A;0.0.0.0
+||mradx.net^$dnsrewrite=NOERROR;A;0.0.0.0
+||*.ms.ok.ru^$dnsrewrite=NOERROR;A;0.0.0.0
+||*.mscu.ok.ru^$dnsrewrite=NOERROR;A;0.0.0.0
+
 # Правила блокировки
 ||strm.yandex.ru^$client='Bluestacks BMAX'
 ||unpkg.com^$important
@@ -503,6 +584,34 @@
 ||adriver.media^
 ||content.adriver.ru^
 ||adfox.ru^
+
+# ====================== Google Crashlytics ======================
+||crashlytics.com^
+||*.crashlytics.com^
+||crashlyticsreports-pa.googleapis.com^
+||firebasecrashlyticssymbols.googleapis.com^
+||firebase-settings.crashlytics.com^
+
+# ====================== Google Firebase Analytics ======================
+||app-measurement.com^
+||*.app-measurement.com^
+||app-analytics-services.com^
+||app-analytics-services-att.com^
+
+# ====================== Google AdMob ======================
+||doubleclick.net^
+||googlesyndication.com^
+||googleadservices.com^
+||adservice.google.*^
+||pagead2.googlesyndication.com^
+||googleads.g.doubleclick.net^
+||2mdn.net^
+||mobileads.google.com^
+
+# ====================== Google Analytics / Tag Manager ======================
+||google-analytics.com^
+||googletagmanager.com^
+||googletagservices.com^
 
 # Spotify  
 94.131.119.85 api-partner.spotify.com  
