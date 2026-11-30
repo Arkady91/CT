@@ -87,17 +87,20 @@
 @@||accscdn.m.taobao.com^
 @@||hy2-*-*.aloranode.top^$important
 
-
-||sdk.mail.ru^$dnsrewrite=NOERROR;A;0.0.0.0
-||rok.mail.ru^$dnsrewrite=NOERROR;A;0.0.0.0
-||api.inappstory.ru^$dnsrewrite=NOERROR;A;0.0.0.0
-||appsflyer.com^$dnsrewrite=NOERROR;A;0.0.0.0
-||googletagmanager.com^$dnsrewrite=NOERROR;A;0.0.0.0
-||yandexadexchange.net^$dnsrewrite=NOERROR;A;0.0.0.0
-||ad.adriver.ru^$dnsrewrite=NOERROR;A;0.0.0.0
-||dsp.adfox.ru^$dnsrewrite=NOERROR;A;0.0.0.0
-||partner.yandex.ru^$dnsrewrite=NOERROR;A;0.0.0.0
-||rs.yandex.ru^$dnsrewrite=NOERROR;A;0.0.0.0
+# ||*.ms.ok.ru^$dnsrewrite=NOERROR;A;0.0.0.0
+# ||*.mscu.ok.ru^$dnsrewrite=NOERROR;A;0.0.0.0
+# ||sdk.mail.ru^$dnsrewrite=NOERROR;A;0.0.0.0
+# ||rok.mail.ru^$dnsrewrite=NOERROR;A;0.0.0.0
+# ||api.inappstory.ru^$dnsrewrite=NOERROR;A;0.0.0.0
+# ||appsflyer.com^$dnsrewrite=NOERROR;A;0.0.0.0
+# ||googletagmanager.com^$dnsrewrite=NOERROR;A;0.0.0.0
+# ||yandexadexchange.net^$dnsrewrite=NOERROR;A;0.0.0.0
+# ||ad.adriver.ru^$dnsrewrite=NOERROR;A;0.0.0.0
+# ||dsp.adfox.ru^$dnsrewrite=NOERROR;A;0.0.0.0
+# ||partner.yandex.ru^$dnsrewrite=NOERROR;A;0.0.0.0
+# ||rs.yandex.ru^$dnsrewrite=NOERROR;A;0.0.0.0
+# ||cu.dzen.ru^$dnsrewrite=NOERROR;A;0.0.0.0
+# ||mradx.net^$dnsrewrite=NOERROR;A;0.0.0.0
 ||doubleclick.net^$dnsrewrite=NOERROR;A;0.0.0.0 # Google Ads
 ||googlesyndication.com^$dnsrewrite=NOERROR;A;0.0.0.0 # Google Ads
 ||pagead2.googlesyndication.com^$dnsrewrite=NOERROR;A;0.0.0.0 # Google Ads
@@ -110,8 +113,6 @@
 ||adform.net^$dnsrewrite=NOERROR;A;0.0.0.0 # Крупная сеть
 ||yandex.ru/rs/*$dnsrewrite=NOERROR;A;0.0.0.0 # Яндекс Директ
 ||yandex.ru/yabs/*$dnsrewrite=NOERROR;A;0.0.0.0 # Яндекс Директ
-||yastatic.net/dfp/$dnsrewrite=NOERROR;A;0.0.0.0
-||yastatic.net/pcode/vast/$dnsrewrite=NOERROR;A;0.0.0.0
 ||an.yandex.ru^$dnsrewrite=NOERROR;A;0.0.0.0 # Яндекс Директ
 ||awaps.yandex.ru^$dnsrewrite=NOERROR;A;0.0.0.0 # Яндекс Директ
 ||adfox.net^$dnsrewrite=NOERROR;A;0.0.0.0 # VK / Mail.ru Group
@@ -124,10 +125,8 @@
 ||teads.tv^$dnsrewrite=NOERROR;A;0.0.0.0 # Видеореклама
 ||criteo.com^$dnsrewrite=NOERROR;A;0.0.0.0 # Criteo
 ||openx.net^$dnsrewrite=NOERROR;A;0.0.0.0 # OpenX
-||cu.dzen.ru^$dnsrewrite=NOERROR;A;0.0.0.0
-||mradx.net^$dnsrewrite=NOERROR;A;0.0.0.0
-||*.ms.ok.ru^$dnsrewrite=NOERROR;A;0.0.0.0
-||*.mscu.ok.ru^$dnsrewrite=NOERROR;A;0.0.0.0
+||yastatic.net/dfp/$dnsrewrite=NOERROR;A;0.0.0.0
+||yastatic.net/pcode/vast/$dnsrewrite=NOERROR;A;0.0.0.0
 
 # Правила блокировки
 ||strm.yandex.ru^$client='Bluestacks BMAX'
