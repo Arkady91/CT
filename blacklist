@@ -87,7 +87,6 @@
 @@||accscdn.m.taobao.com^
 @@||hy2-*-*.aloranode.top^$important
 @@||my.serv.host^$important
-
 @@||firebaseinstallations.googleapis.com^$important
 
 ||yandex.ru/rs/*$dnsrewrite=NOERROR;A;0.0.0.0 # Яндекс Директ
@@ -95,10 +94,9 @@
 ||yastatic.net/dfp/$dnsrewrite=NOERROR;A;0.0.0.0
 ||yastatic.net/pcode/vast/$dnsrewrite=NOERROR;A;0.0.0.0
 
+# Правила блокировки
 ||ext-strm-*-*.strm.yandex.net^$important
 ||strm-*-*.strm.yandex.net^$important
-
-# Правила блокировки
 ||strm.yandex.ru^$client='Bluestacks BMAX'
 ||unpkg.com^$important
 ||websitealive1.com^$important
